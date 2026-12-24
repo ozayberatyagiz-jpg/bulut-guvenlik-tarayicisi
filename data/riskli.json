@@ -1,0 +1,10 @@
+{
+  "syntetik": true,
+  "senaryo": "Riskli demo",
+  "bucket": {"public": true, "contains_personal_data": true},
+  "account": {"mfa": false},
+  "disk": {"encrypted": false, "contains_personal_data": true},
+  "password_policy": {"min_length": 8},
+  "permissions": {"actions": ["read", "*"], "resources": ["*"]},
+  "logging": {"enabled": false}
+}

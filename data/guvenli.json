@@ -1,0 +1,10 @@
+{
+  "syntetik": true,
+  "senaryo": "Düzeltilmiş demo",
+  "bucket": {"public": false, "contains_personal_data": true},
+  "account": {"mfa": true},
+  "disk": {"encrypted": true, "contains_personal_data": true},
+  "password_policy": {"min_length": 15},
+  "permissions": {"actions": ["read"], "resources": ["demo-bucket"]},
+  "logging": {"enabled": true}
+}

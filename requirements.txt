@@ -1,0 +1,2 @@
+# Python 3.9+; yalnızca Python standart kütüphanesi kullanılır.
+# Harici paket kurulumu gerekmez.
