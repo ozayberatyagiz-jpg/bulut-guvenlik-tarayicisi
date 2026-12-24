@@ -1,0 +1,7 @@
+﻿rule_id,title,severity,evidence,recommendation,kvkk_risk
+R01,Herkese açık bucket,Critical,bucket.public = true,Genel erişimi kapat; yalnızca gerekli rollere izin ver.,Doğrudan
+R02,MFA kapalı,High,account.mfa = false,Çok faktörlü kimlik doğrulamayı etkinleştir.,Dolaylı
+R03,Şifrelenmemiş disk,High,disk.encrypted = false,Disk ve yedeklerde şifreleme uygula; anahtar erişimini sınırla.,Doğrudan
+R04,Zayıf parola politikası,Medium,min_length = 8; proje eşiği = 12,Örnek eşik olarak en az 12 karakter uygula; MFA ile destekle.,Dolaylı
+R05,Gereğinden geniş yetki,Critical,actions veya resources joker karakter içeriyor,Joker yetkiyi kaldır; gerekli işlem ve kaynakları tek tek tanımla.,Dolaylı
+R06,Olay kaydı kapalı,Low,logging.enabled = false,Erişim ve yönetim olaylarını güvenli biçimde kaydet ve izle.,Dolaylı

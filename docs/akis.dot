@@ -1,0 +1,18 @@
+digraph Akis {
+  graph [bgcolor="white", rankdir=TB, pad="0.25", nodesep="0.35", ranksep="0.34", fontname="DejaVu Sans"];
+  node [shape=box, style="rounded,filled", fillcolor="#eff5fa", color="#24516c", fontname="DejaVu Sans", fontsize=12, margin="0.17,0.10"];
+  edge [color="#52778c", fontname="DejaVu Sans", fontsize=10, arrowsize=0.7];
+  basla [label="Başla", shape=oval, fillcolor="#dcece9"];
+  oku [label="Yerel JSON dosyasını oku"];
+  kontrol [label="Sentetik mi?\nAlanlar ve tipler geçerli mi?",shape=diamond,style=filled,fillcolor="#fff3db"];
+  hata [label="Hata mesajı\nİşlem durur",fillcolor="#fbe6e2",color="#a94c43"];
+  tara [label="6 kuralı sırayla kontrol et"];
+  bulgu [label="İhlal varsa listeye ekle\nSeviye, kanıt, öneri, KVKK riski"];
+  say [label="Bulguları risk seviyesine göre say"];
+  yaz [label="JSON + CSV + Markdown yaz\nEkrana özeti bas",fillcolor="#e0f0ed"];
+  bit [label="Bitir",shape=oval,fillcolor="#dcece9"];
+  basla -> oku -> kontrol;
+  kontrol -> hata [label="Hayır"];
+  kontrol -> tara [label="Evet"];
+  tara -> bulgu -> say -> yaz -> bit;
+}

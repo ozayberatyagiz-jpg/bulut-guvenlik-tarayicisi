@@ -1,0 +1,21 @@
+test_canli_mfa_degisikligi (test_tarayici.TarayiciTestleri.test_canli_mfa_degisikligi) ... ok
+test_gecersiz_ve_eksik_veri (test_tarayici.TarayiciTestleri.test_gecersiz_ve_eksik_veri) ... ok
+test_guvenli_sifir_bulgu (test_tarayici.TarayiciTestleri.test_guvenli_sifir_bulgu) ... ok
+test_parola_esigi (test_tarayici.TarayiciTestleri.test_parola_esigi) ... ok
+test_rapor_tutarliligi (test_tarayici.TarayiciTestleri.test_rapor_tutarliligi) ... ok
+test_risk_baglama_gore (test_tarayici.TarayiciTestleri.test_risk_baglama_gore) ... ok
+test_riskli_alti_bulgu (test_tarayici.TarayiciTestleri.test_riskli_alti_bulgu) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK
+
+Riskli demo | 6 kural | 6 bulgu
+  R01 [Critical] Herkese açık bucket
+  R02 [High] MFA kapalı
+  R03 [High] Şifrelenmemiş disk
+  R04 [Medium] Zayıf parola politikası
+  R05 [Critical] Gereğinden geniş yetki
+  R06 [Low] Olay kaydı kapalı
+  Critical: 2 | High: 2 | Medium: 1 | Low: 1

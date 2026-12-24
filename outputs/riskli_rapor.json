@@ -1,0 +1,62 @@
+{
+  "scenario": "Riskli demo",
+  "synthetic": true,
+  "rules_checked": 6,
+  "total_findings": 6,
+  "severity_counts": {
+    "Critical": 2,
+    "High": 2,
+    "Medium": 1,
+    "Low": 1
+  },
+  "findings": [
+    {
+      "rule_id": "R01",
+      "title": "Herkese açık bucket",
+      "severity": "Critical",
+      "evidence": "bucket.public = true",
+      "recommendation": "Genel erişimi kapat; yalnızca gerekli rollere izin ver.",
+      "kvkk_risk": "Doğrudan"
+    },
+    {
+      "rule_id": "R02",
+      "title": "MFA kapalı",
+      "severity": "High",
+      "evidence": "account.mfa = false",
+      "recommendation": "Çok faktörlü kimlik doğrulamayı etkinleştir.",
+      "kvkk_risk": "Dolaylı"
+    },
+    {
+      "rule_id": "R03",
+      "title": "Şifrelenmemiş disk",
+      "severity": "High",
+      "evidence": "disk.encrypted = false",
+      "recommendation": "Disk ve yedeklerde şifreleme uygula; anahtar erişimini sınırla.",
+      "kvkk_risk": "Doğrudan"
+    },
+    {
+      "rule_id": "R04",
+      "title": "Zayıf parola politikası",
+      "severity": "Medium",
+      "evidence": "min_length = 8; proje eşiği = 12",
+      "recommendation": "Örnek eşik olarak en az 12 karakter uygula; MFA ile destekle.",
+      "kvkk_risk": "Dolaylı"
+    },
+    {
+      "rule_id": "R05",
+      "title": "Gereğinden geniş yetki",
+      "severity": "Critical",
+      "evidence": "actions veya resources joker karakter içeriyor",
+      "recommendation": "Joker yetkiyi kaldır; gerekli işlem ve kaynakları tek tek tanımla.",
+      "kvkk_risk": "Dolaylı"
+    },
+    {
+      "rule_id": "R06",
+      "title": "Olay kaydı kapalı",
+      "severity": "Low",
+      "evidence": "logging.enabled = false",
+      "recommendation": "Erişim ve yönetim olaylarını güvenli biçimde kaydet ve izle.",
+      "kvkk_risk": "Dolaylı"
+    }
+  ]
+}

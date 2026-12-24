@@ -1,0 +1,13 @@
+{
+  "scenario": "Düzeltilmiş demo",
+  "synthetic": true,
+  "rules_checked": 6,
+  "total_findings": 0,
+  "severity_counts": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 0
+  },
+  "findings": []
+}
